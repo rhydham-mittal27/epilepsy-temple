@@ -550,3 +550,9 @@ EEG alone gives far too many false alarms (§6.5). The planned fixes:
 - Jeppesen J et al. (2024). *Seizure detection with ictal tachycardia using HRV and patient-adaptive ML.* Epileptic Disord.
 
 Full reference lists are in each document.
+
+## 13. Author and acknowledgements
+
+All research, code, analysis and writing in this repository are by **Rhydham Mittal** (Chandigarh University).
+
+Thanks to **Tohid Haque** (CollabFluenz) for suggesting the initial idea of investigating ear-level EEG for seizure detection.
