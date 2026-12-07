@@ -1,0 +1,89 @@
+{
+ "1_patient_independence": {
+  "patients_evaluated": 71,
+  "folds": 5,
+  "patients_split_across_folds": 0,
+  "rule": "model for patient s is fitted on pool rows with fold != fold(s)"
+ },
+ "2_time_separation": {
+  "windows_in_both_parts": 0,
+  "tuning_seizures": 154,
+  "test_seizures": 649,
+  "seizures_in_both_parts": 0,
+  "rule": "tune: t <= cut; test: t - 4 s > cut (straddling windows dropped); cut = end of 2nd seizure + 600 s"
+ },
+ "3_threshold_independence": {
+  "EEG only (ear)": {
+   "thresholds_changed": 0,
+   "rules": 6
+  },
+  "EEG + ECG": {
+   "thresholds_changed": 0,
+   "rules": 6
+  },
+  "EEG + ECG + context + HR-excess": {
+   "thresholds_changed": 0,
+   "rules": 6
+  }
+ },
+ "4_causality": {
+  "recordings_tested": 20,
+  "max_change_in_past_rows_after_future_perturbation": 0.0,
+  "warmup_rows_affected_by_change_at_window_100_(of_first_100)": 100,
+  "note": "baseline initialisation uses the first 30 windows (1 min) for normalisation and the first 5 min for the HR-excess fit"
+ },
+ "5_warmup_exposure": {
+  "test_seizures": 649,
+  "onset_within_first_5min_of_recording": 25,
+  "onset_within_first_1min_of_recording": 9
+ },
+ "6_without_first_5min_of_test_recordings": {
+  "EEG only (ear)": {
+   "sens>=0.5": {
+    "sensitivity": 0.40705128205128205,
+    "fa_day": 59.98031987698945
+   }
+  },
+  "EEG + ECG": {
+   "sens>=0.5": {
+    "sensitivity": 0.4182692307692308,
+    "fa_day": 45.303564919300406
+   }
+  },
+  "EEG + ECG + context + HR-excess": {
+   "sens>=0.5": {
+    "sensitivity": 0.4423076923076923,
+    "fa_day": 33.71428087017705
+   }
+  },
+  "EEG + ECG vs EEG only (ear)": {
+   "fa_base": 67.569126802978,
+   "fa_other": 49.15671249625654,
+   "ratio": 0.7275025565979348,
+   "ratio_ci": [
+    0.6524715413914995,
+    0.8171436215760485
+   ],
+   "wilcoxon_p": 8.504149885823966e-06,
+   "patients_fewer_fa": 54,
+   "patients": 71,
+   "detected_base": 254,
+   "detected_other": 261
+  },
+  "EEG + ECG + context + HR-excess vs EEG only (ear)": {
+   "fa_base": 67.569126802978,
+   "fa_other": 38.468802002209216,
+   "ratio": 0.5693251314965012,
+   "ratio_ci": [
+    0.4831099457639556,
+    0.6799119261342333
+   ],
+   "wilcoxon_p": 2.6710942131886537e-10,
+   "patients_fewer_fa": 61,
+   "patients": 71,
+   "detected_base": 254,
+   "detected_other": 276
+  },
+  "test_seizures_kept": 624.0
+ }
+}
