@@ -74,10 +74,10 @@ for n, r, s, pr, f1, fp in [(E, "sens>=0.5", 54, 3.6, 0.067, 50.3), (E, "fa<=5/d
                             (EC, "sens>=0.5", 55, 4.9, 0.090, 37.3), (EC, "fa<=5/day", 21, 20.3, 0.204, 2.8),
                             (F, "sens>=0.5", 55, 6.2, 0.112, 28.7), (F, "fa<=5/day", 27, 22.6, 0.245, 3.2)]:
     z = szc[n][r]
-    chk(f"Table II {n} {r} sens", s, z["sensitivity"], 0, "szcore.json", 100)
-    chk(f"Table II {n} {r} precision", pr, z["precision"], 1, "szcore.json", 100)
-    chk(f"Table II {n} {r} F1", f1, z["f1"], 3, "szcore.json")
-    chk(f"Table II {n} {r} FP/24h", fp, z["fp_per_24h"], 1, "szcore.json")
+    chk(f"Table III (SzCORE) {n} {r} sens", s, z["sensitivity"], 0, "szcore.json", 100)
+    chk(f"Table III (SzCORE) {n} {r} precision", pr, z["precision"], 1, "szcore.json", 100)
+    chk(f"Table III (SzCORE) {n} {r} F1", f1, z["f1"], 3, "szcore.json")
+    chk(f"Table III (SzCORE) {n} {r} FP/24h", fp, z["fp_per_24h"], 1, "szcore.json")
 # matched sensitivity (secondary, 125 patients)
 mt = m["matched"]
 for k, q in zip(("0.5", "0.6", "0.7"), (18, 24, 31)):
@@ -128,11 +128,11 @@ if abl:
     for key, vals in T:
         for r, (ra, lo, hi, d1, d0) in zip(["sens>=0.5", "sens>=0.6", "sens>=0.7"], vals):
             x = AP[key][r]
-            chk(f"Table III {key} {r} ratio", ra, x["ratio"], 2, "ablation.json")
-            chk(f"Table III {key} {r} CI lo", lo, x["ratio_ci"][0], 2, "ablation.json")
-            chk(f"Table III {key} {r} CI hi", hi, x["ratio_ci"][1], 2, "ablation.json")
-            chk(f"Table III {key} {r} detected", d1, x["detected_other"], 0, "ablation.json")
-            chk(f"Table III {key} {r} detected ref", d0, x["detected_base"], 0, "ablation.json")
+            chk(f"Table II (ablation) {key} {r} ratio", ra, x["ratio"], 2, "ablation.json")
+            chk(f"Table II (ablation) {key} {r} CI lo", lo, x["ratio_ci"][0], 2, "ablation.json")
+            chk(f"Table II (ablation) {key} {r} CI hi", hi, x["ratio_ci"][1], 2, "ablation.json")
+            chk(f"Table II (ablation) {key} {r} detected", d1, x["detected_other"], 0, "ablation.json")
+            chk(f"Table II (ablation) {key} {r} detected ref", d0, x["detected_base"], 0, "ablation.json")
     chk("Ablation text: HR-excess fewer FA 50%", 56, AP[f"{H} vs {EC}"]["sens>=0.5"]["patients_fewer_fa"], 0, "ablation.json")
     chk("Ablation text: HR-excess fewer FA 60%", 58, AP[f"{H} vs {EC}"]["sens>=0.6"]["patients_fewer_fa"], 0, "ablation.json")
     rows.append(dict(where="Ablation text: HR-excess Wilcoxon p<1e-6 at 50/60%", quoted="<1e-6",

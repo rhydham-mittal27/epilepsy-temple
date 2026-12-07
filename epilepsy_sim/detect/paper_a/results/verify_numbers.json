@@ -563,168 +563,168 @@
    "source": "calibrated.json"
   },
   {
-   "where": "Table II EEG only (ear) sens>=0.5 sens",
+   "where": "Table III (SzCORE) EEG only (ear) sens>=0.5 sens",
    "quoted": 54,
    "recomputed": 54.0,
    "ok": true,
    "source": "szcore.json"
   },
   {
-   "where": "Table II EEG only (ear) sens>=0.5 precision",
+   "where": "Table III (SzCORE) EEG only (ear) sens>=0.5 precision",
    "quoted": 3.6,
    "recomputed": 3.6,
    "ok": true,
    "source": "szcore.json"
   },
   {
-   "where": "Table II EEG only (ear) sens>=0.5 F1",
+   "where": "Table III (SzCORE) EEG only (ear) sens>=0.5 F1",
    "quoted": 0.067,
    "recomputed": 0.067,
    "ok": true,
    "source": "szcore.json"
   },
   {
-   "where": "Table II EEG only (ear) sens>=0.5 FP/24h",
+   "where": "Table III (SzCORE) EEG only (ear) sens>=0.5 FP/24h",
    "quoted": 50.3,
    "recomputed": 50.3,
    "ok": true,
    "source": "szcore.json"
   },
   {
-   "where": "Table II EEG only (ear) fa<=5/day sens",
+   "where": "Table III (SzCORE) EEG only (ear) fa<=5/day sens",
    "quoted": 12,
    "recomputed": 12.0,
    "ok": true,
    "source": "szcore.json"
   },
   {
-   "where": "Table II EEG only (ear) fa<=5/day precision",
+   "where": "Table III (SzCORE) EEG only (ear) fa<=5/day precision",
    "quoted": 10.4,
    "recomputed": 10.4,
    "ok": true,
    "source": "szcore.json"
   },
   {
-   "where": "Table II EEG only (ear) fa<=5/day F1",
+   "where": "Table III (SzCORE) EEG only (ear) fa<=5/day F1",
    "quoted": 0.113,
    "recomputed": 0.113,
    "ok": true,
    "source": "szcore.json"
   },
   {
-   "where": "Table II EEG only (ear) fa<=5/day FP/24h",
+   "where": "Table III (SzCORE) EEG only (ear) fa<=5/day FP/24h",
    "quoted": 3.7,
    "recomputed": 3.7,
    "ok": true,
    "source": "szcore.json"
   },
   {
-   "where": "Table II EEG + ECG sens>=0.5 sens",
+   "where": "Table III (SzCORE) EEG + ECG sens>=0.5 sens",
    "quoted": 55,
    "recomputed": 55.0,
    "ok": true,
    "source": "szcore.json"
   },
   {
-   "where": "Table II EEG + ECG sens>=0.5 precision",
+   "where": "Table III (SzCORE) EEG + ECG sens>=0.5 precision",
    "quoted": 4.9,
    "recomputed": 4.9,
    "ok": true,
    "source": "szcore.json"
   },
   {
-   "where": "Table II EEG + ECG sens>=0.5 F1",
+   "where": "Table III (SzCORE) EEG + ECG sens>=0.5 F1",
    "quoted": 0.09,
    "recomputed": 0.09,
    "ok": true,
    "source": "szcore.json"
   },
   {
-   "where": "Table II EEG + ECG sens>=0.5 FP/24h",
+   "where": "Table III (SzCORE) EEG + ECG sens>=0.5 FP/24h",
    "quoted": 37.3,
    "recomputed": 37.3,
    "ok": true,
    "source": "szcore.json"
   },
   {
-   "where": "Table II EEG + ECG fa<=5/day sens",
+   "where": "Table III (SzCORE) EEG + ECG fa<=5/day sens",
    "quoted": 21,
    "recomputed": 21.0,
    "ok": true,
    "source": "szcore.json"
   },
   {
-   "where": "Table II EEG + ECG fa<=5/day precision",
+   "where": "Table III (SzCORE) EEG + ECG fa<=5/day precision",
    "quoted": 20.3,
    "recomputed": 20.3,
    "ok": true,
    "source": "szcore.json"
   },
   {
-   "where": "Table II EEG + ECG fa<=5/day F1",
+   "where": "Table III (SzCORE) EEG + ECG fa<=5/day F1",
    "quoted": 0.204,
    "recomputed": 0.204,
    "ok": true,
    "source": "szcore.json"
   },
   {
-   "where": "Table II EEG + ECG fa<=5/day FP/24h",
+   "where": "Table III (SzCORE) EEG + ECG fa<=5/day FP/24h",
    "quoted": 2.8,
    "recomputed": 2.8,
    "ok": true,
    "source": "szcore.json"
   },
   {
-   "where": "Table II EEG + ECG + context + HR-excess sens>=0.5 sens",
+   "where": "Table III (SzCORE) EEG + ECG + context + HR-excess sens>=0.5 sens",
    "quoted": 55,
    "recomputed": 55.0,
    "ok": true,
    "source": "szcore.json"
   },
   {
-   "where": "Table II EEG + ECG + context + HR-excess sens>=0.5 precision",
+   "where": "Table III (SzCORE) EEG + ECG + context + HR-excess sens>=0.5 precision",
    "quoted": 6.2,
    "recomputed": 6.2,
    "ok": true,
    "source": "szcore.json"
   },
   {
-   "where": "Table II EEG + ECG + context + HR-excess sens>=0.5 F1",
+   "where": "Table III (SzCORE) EEG + ECG + context + HR-excess sens>=0.5 F1",
    "quoted": 0.112,
    "recomputed": 0.112,
    "ok": true,
    "source": "szcore.json"
   },
   {
-   "where": "Table II EEG + ECG + context + HR-excess sens>=0.5 FP/24h",
+   "where": "Table III (SzCORE) EEG + ECG + context + HR-excess sens>=0.5 FP/24h",
    "quoted": 28.7,
    "recomputed": 28.7,
    "ok": true,
    "source": "szcore.json"
   },
   {
-   "where": "Table II EEG + ECG + context + HR-excess fa<=5/day sens",
+   "where": "Table III (SzCORE) EEG + ECG + context + HR-excess fa<=5/day sens",
    "quoted": 27,
    "recomputed": 27.0,
    "ok": true,
    "source": "szcore.json"
   },
   {
-   "where": "Table II EEG + ECG + context + HR-excess fa<=5/day precision",
+   "where": "Table III (SzCORE) EEG + ECG + context + HR-excess fa<=5/day precision",
    "quoted": 22.6,
    "recomputed": 22.6,
    "ok": true,
    "source": "szcore.json"
   },
   {
-   "where": "Table II EEG + ECG + context + HR-excess fa<=5/day F1",
+   "where": "Table III (SzCORE) EEG + ECG + context + HR-excess fa<=5/day F1",
    "quoted": 0.245,
    "recomputed": 0.245,
    "ok": true,
    "source": "szcore.json"
   },
   {
-   "where": "Table II EEG + ECG + context + HR-excess fa<=5/day FP/24h",
+   "where": "Table III (SzCORE) EEG + ECG + context + HR-excess fa<=5/day FP/24h",
    "quoted": 3.2,
    "recomputed": 3.2,
    "ok": true,
@@ -1011,420 +1011,420 @@
    "source": "results_seizeit2/stage2.json"
   },
   {
-   "where": "Table III EEG + ECG + HR-excess vs EEG + ECG sens>=0.5 ratio",
+   "where": "Table II (ablation) EEG + ECG + HR-excess vs EEG + ECG sens>=0.5 ratio",
    "quoted": 0.87,
    "recomputed": 0.87,
    "ok": true,
    "source": "ablation.json"
   },
   {
-   "where": "Table III EEG + ECG + HR-excess vs EEG + ECG sens>=0.5 CI lo",
+   "where": "Table II (ablation) EEG + ECG + HR-excess vs EEG + ECG sens>=0.5 CI lo",
    "quoted": 0.75,
    "recomputed": 0.75,
    "ok": true,
    "source": "ablation.json"
   },
   {
-   "where": "Table III EEG + ECG + HR-excess vs EEG + ECG sens>=0.5 CI hi",
+   "where": "Table II (ablation) EEG + ECG + HR-excess vs EEG + ECG sens>=0.5 CI hi",
    "quoted": 1.01,
    "recomputed": 1.01,
    "ok": true,
    "source": "ablation.json"
   },
   {
-   "where": "Table III EEG + ECG + HR-excess vs EEG + ECG sens>=0.5 detected",
+   "where": "Table II (ablation) EEG + ECG + HR-excess vs EEG + ECG sens>=0.5 detected",
    "quoted": 278,
    "recomputed": 278.0,
    "ok": true,
    "source": "ablation.json"
   },
   {
-   "where": "Table III EEG + ECG + HR-excess vs EEG + ECG sens>=0.5 detected ref",
+   "where": "Table II (ablation) EEG + ECG + HR-excess vs EEG + ECG sens>=0.5 detected ref",
    "quoted": 269,
    "recomputed": 269.0,
    "ok": true,
    "source": "ablation.json"
   },
   {
-   "where": "Table III EEG + ECG + HR-excess vs EEG + ECG sens>=0.6 ratio",
+   "where": "Table II (ablation) EEG + ECG + HR-excess vs EEG + ECG sens>=0.6 ratio",
    "quoted": 0.91,
    "recomputed": 0.91,
    "ok": true,
    "source": "ablation.json"
   },
   {
-   "where": "Table III EEG + ECG + HR-excess vs EEG + ECG sens>=0.6 CI lo",
+   "where": "Table II (ablation) EEG + ECG + HR-excess vs EEG + ECG sens>=0.6 CI lo",
    "quoted": 0.8,
    "recomputed": 0.8,
    "ok": true,
    "source": "ablation.json"
   },
   {
-   "where": "Table III EEG + ECG + HR-excess vs EEG + ECG sens>=0.6 CI hi",
+   "where": "Table II (ablation) EEG + ECG + HR-excess vs EEG + ECG sens>=0.6 CI hi",
    "quoted": 1.05,
    "recomputed": 1.05,
    "ok": true,
    "source": "ablation.json"
   },
   {
-   "where": "Table III EEG + ECG + HR-excess vs EEG + ECG sens>=0.6 detected",
+   "where": "Table II (ablation) EEG + ECG + HR-excess vs EEG + ECG sens>=0.6 detected",
    "quoted": 353,
    "recomputed": 353.0,
    "ok": true,
    "source": "ablation.json"
   },
   {
-   "where": "Table III EEG + ECG + HR-excess vs EEG + ECG sens>=0.6 detected ref",
+   "where": "Table II (ablation) EEG + ECG + HR-excess vs EEG + ECG sens>=0.6 detected ref",
    "quoted": 340,
    "recomputed": 340.0,
    "ok": true,
    "source": "ablation.json"
   },
   {
-   "where": "Table III EEG + ECG + HR-excess vs EEG + ECG sens>=0.7 ratio",
+   "where": "Table II (ablation) EEG + ECG + HR-excess vs EEG + ECG sens>=0.7 ratio",
    "quoted": 1.24,
    "recomputed": 1.24,
    "ok": true,
    "source": "ablation.json"
   },
   {
-   "where": "Table III EEG + ECG + HR-excess vs EEG + ECG sens>=0.7 CI lo",
+   "where": "Table II (ablation) EEG + ECG + HR-excess vs EEG + ECG sens>=0.7 CI lo",
    "quoted": 1.08,
    "recomputed": 1.08,
    "ok": true,
    "source": "ablation.json"
   },
   {
-   "where": "Table III EEG + ECG + HR-excess vs EEG + ECG sens>=0.7 CI hi",
+   "where": "Table II (ablation) EEG + ECG + HR-excess vs EEG + ECG sens>=0.7 CI hi",
    "quoted": 1.46,
    "recomputed": 1.46,
    "ok": true,
    "source": "ablation.json"
   },
   {
-   "where": "Table III EEG + ECG + HR-excess vs EEG + ECG sens>=0.7 detected",
+   "where": "Table II (ablation) EEG + ECG + HR-excess vs EEG + ECG sens>=0.7 detected",
    "quoted": 435,
    "recomputed": 435.0,
    "ok": true,
    "source": "ablation.json"
   },
   {
-   "where": "Table III EEG + ECG + HR-excess vs EEG + ECG sens>=0.7 detected ref",
+   "where": "Table II (ablation) EEG + ECG + HR-excess vs EEG + ECG sens>=0.7 detected ref",
    "quoted": 381,
    "recomputed": 381.0,
    "ok": true,
    "source": "ablation.json"
   },
   {
-   "where": "Table III EEG + ECG + context vs EEG + ECG sens>=0.5 ratio",
+   "where": "Table II (ablation) EEG + ECG + context vs EEG + ECG sens>=0.5 ratio",
    "quoted": 0.7,
    "recomputed": 0.7,
    "ok": true,
    "source": "ablation.json"
   },
   {
-   "where": "Table III EEG + ECG + context vs EEG + ECG sens>=0.5 CI lo",
+   "where": "Table II (ablation) EEG + ECG + context vs EEG + ECG sens>=0.5 CI lo",
    "quoted": 0.66,
    "recomputed": 0.66,
    "ok": true,
    "source": "ablation.json"
   },
   {
-   "where": "Table III EEG + ECG + context vs EEG + ECG sens>=0.5 CI hi",
+   "where": "Table II (ablation) EEG + ECG + context vs EEG + ECG sens>=0.5 CI hi",
    "quoted": 0.75,
    "recomputed": 0.75,
    "ok": true,
    "source": "ablation.json"
   },
   {
-   "where": "Table III EEG + ECG + context vs EEG + ECG sens>=0.5 detected",
+   "where": "Table II (ablation) EEG + ECG + context vs EEG + ECG sens>=0.5 detected",
    "quoted": 266,
    "recomputed": 266.0,
    "ok": true,
    "source": "ablation.json"
   },
   {
-   "where": "Table III EEG + ECG + context vs EEG + ECG sens>=0.5 detected ref",
+   "where": "Table II (ablation) EEG + ECG + context vs EEG + ECG sens>=0.5 detected ref",
    "quoted": 269,
    "recomputed": 269.0,
    "ok": true,
    "source": "ablation.json"
   },
   {
-   "where": "Table III EEG + ECG + context vs EEG + ECG sens>=0.6 ratio",
+   "where": "Table II (ablation) EEG + ECG + context vs EEG + ECG sens>=0.6 ratio",
    "quoted": 0.85,
    "recomputed": 0.85,
    "ok": true,
    "source": "ablation.json"
   },
   {
-   "where": "Table III EEG + ECG + context vs EEG + ECG sens>=0.6 CI lo",
+   "where": "Table II (ablation) EEG + ECG + context vs EEG + ECG sens>=0.6 CI lo",
    "quoted": 0.81,
    "recomputed": 0.81,
    "ok": true,
    "source": "ablation.json"
   },
   {
-   "where": "Table III EEG + ECG + context vs EEG + ECG sens>=0.6 CI hi",
+   "where": "Table II (ablation) EEG + ECG + context vs EEG + ECG sens>=0.6 CI hi",
    "quoted": 0.9,
    "recomputed": 0.9,
    "ok": true,
    "source": "ablation.json"
   },
   {
-   "where": "Table III EEG + ECG + context vs EEG + ECG sens>=0.6 detected",
+   "where": "Table II (ablation) EEG + ECG + context vs EEG + ECG sens>=0.6 detected",
    "quoted": 345,
    "recomputed": 345.0,
    "ok": true,
    "source": "ablation.json"
   },
   {
-   "where": "Table III EEG + ECG + context vs EEG + ECG sens>=0.6 detected ref",
+   "where": "Table II (ablation) EEG + ECG + context vs EEG + ECG sens>=0.6 detected ref",
    "quoted": 340,
    "recomputed": 340.0,
    "ok": true,
    "source": "ablation.json"
   },
   {
-   "where": "Table III EEG + ECG + context vs EEG + ECG sens>=0.7 ratio",
+   "where": "Table II (ablation) EEG + ECG + context vs EEG + ECG sens>=0.7 ratio",
    "quoted": 0.93,
    "recomputed": 0.93,
    "ok": true,
    "source": "ablation.json"
   },
   {
-   "where": "Table III EEG + ECG + context vs EEG + ECG sens>=0.7 CI lo",
+   "where": "Table II (ablation) EEG + ECG + context vs EEG + ECG sens>=0.7 CI lo",
    "quoted": 0.89,
    "recomputed": 0.89,
    "ok": true,
    "source": "ablation.json"
   },
   {
-   "where": "Table III EEG + ECG + context vs EEG + ECG sens>=0.7 CI hi",
+   "where": "Table II (ablation) EEG + ECG + context vs EEG + ECG sens>=0.7 CI hi",
    "quoted": 0.98,
    "recomputed": 0.98,
    "ok": true,
    "source": "ablation.json"
   },
   {
-   "where": "Table III EEG + ECG + context vs EEG + ECG sens>=0.7 detected",
+   "where": "Table II (ablation) EEG + ECG + context vs EEG + ECG sens>=0.7 detected",
    "quoted": 387,
    "recomputed": 387.0,
    "ok": true,
    "source": "ablation.json"
   },
   {
-   "where": "Table III EEG + ECG + context vs EEG + ECG sens>=0.7 detected ref",
+   "where": "Table II (ablation) EEG + ECG + context vs EEG + ECG sens>=0.7 detected ref",
    "quoted": 381,
    "recomputed": 381.0,
    "ok": true,
    "source": "ablation.json"
   },
   {
-   "where": "Table III EEG + ECG + context + HR-excess vs EEG + ECG + context sens>=0.5 ratio",
+   "where": "Table II (ablation) EEG + ECG + context + HR-excess vs EEG + ECG + context sens>=0.5 ratio",
    "quoted": 1.09,
    "recomputed": 1.09,
    "ok": true,
    "source": "ablation.json"
   },
   {
-   "where": "Table III EEG + ECG + context + HR-excess vs EEG + ECG + context sens>=0.5 CI lo",
+   "where": "Table II (ablation) EEG + ECG + context + HR-excess vs EEG + ECG + context sens>=0.5 CI lo",
    "quoted": 0.98,
    "recomputed": 0.98,
    "ok": true,
    "source": "ablation.json"
   },
   {
-   "where": "Table III EEG + ECG + context + HR-excess vs EEG + ECG + context sens>=0.5 CI hi",
+   "where": "Table II (ablation) EEG + ECG + context + HR-excess vs EEG + ECG + context sens>=0.5 CI hi",
    "quoted": 1.28,
    "recomputed": 1.28,
    "ok": true,
    "source": "ablation.json"
   },
   {
-   "where": "Table III EEG + ECG + context + HR-excess vs EEG + ECG + context sens>=0.5 detected",
+   "where": "Table II (ablation) EEG + ECG + context + HR-excess vs EEG + ECG + context sens>=0.5 detected",
    "quoted": 287,
    "recomputed": 287.0,
    "ok": true,
    "source": "ablation.json"
   },
   {
-   "where": "Table III EEG + ECG + context + HR-excess vs EEG + ECG + context sens>=0.5 detected ref",
+   "where": "Table II (ablation) EEG + ECG + context + HR-excess vs EEG + ECG + context sens>=0.5 detected ref",
    "quoted": 266,
    "recomputed": 266.0,
    "ok": true,
    "source": "ablation.json"
   },
   {
-   "where": "Table III EEG + ECG + context + HR-excess vs EEG + ECG + context sens>=0.6 ratio",
+   "where": "Table II (ablation) EEG + ECG + context + HR-excess vs EEG + ECG + context sens>=0.6 ratio",
    "quoted": 0.95,
    "recomputed": 0.95,
    "ok": true,
    "source": "ablation.json"
   },
   {
-   "where": "Table III EEG + ECG + context + HR-excess vs EEG + ECG + context sens>=0.6 CI lo",
+   "where": "Table II (ablation) EEG + ECG + context + HR-excess vs EEG + ECG + context sens>=0.6 CI lo",
    "quoted": 0.84,
    "recomputed": 0.84,
    "ok": true,
    "source": "ablation.json"
   },
   {
-   "where": "Table III EEG + ECG + context + HR-excess vs EEG + ECG + context sens>=0.6 CI hi",
+   "where": "Table II (ablation) EEG + ECG + context + HR-excess vs EEG + ECG + context sens>=0.6 CI hi",
    "quoted": 1.08,
    "recomputed": 1.08,
    "ok": true,
    "source": "ablation.json"
   },
   {
-   "where": "Table III EEG + ECG + context + HR-excess vs EEG + ECG + context sens>=0.6 detected",
+   "where": "Table II (ablation) EEG + ECG + context + HR-excess vs EEG + ECG + context sens>=0.6 detected",
    "quoted": 357,
    "recomputed": 357.0,
    "ok": true,
    "source": "ablation.json"
   },
   {
-   "where": "Table III EEG + ECG + context + HR-excess vs EEG + ECG + context sens>=0.6 detected ref",
+   "where": "Table II (ablation) EEG + ECG + context + HR-excess vs EEG + ECG + context sens>=0.6 detected ref",
    "quoted": 345,
    "recomputed": 345.0,
    "ok": true,
    "source": "ablation.json"
   },
   {
-   "where": "Table III EEG + ECG + context + HR-excess vs EEG + ECG + context sens>=0.7 ratio",
+   "where": "Table II (ablation) EEG + ECG + context + HR-excess vs EEG + ECG + context sens>=0.7 ratio",
    "quoted": 1.1,
    "recomputed": 1.1,
    "ok": true,
    "source": "ablation.json"
   },
   {
-   "where": "Table III EEG + ECG + context + HR-excess vs EEG + ECG + context sens>=0.7 CI lo",
+   "where": "Table II (ablation) EEG + ECG + context + HR-excess vs EEG + ECG + context sens>=0.7 CI lo",
    "quoted": 0.98,
    "recomputed": 0.98,
    "ok": true,
    "source": "ablation.json"
   },
   {
-   "where": "Table III EEG + ECG + context + HR-excess vs EEG + ECG + context sens>=0.7 CI hi",
+   "where": "Table II (ablation) EEG + ECG + context + HR-excess vs EEG + ECG + context sens>=0.7 CI hi",
    "quoted": 1.26,
    "recomputed": 1.26,
    "ok": true,
    "source": "ablation.json"
   },
   {
-   "where": "Table III EEG + ECG + context + HR-excess vs EEG + ECG + context sens>=0.7 detected",
+   "where": "Table II (ablation) EEG + ECG + context + HR-excess vs EEG + ECG + context sens>=0.7 detected",
    "quoted": 425,
    "recomputed": 425.0,
    "ok": true,
    "source": "ablation.json"
   },
   {
-   "where": "Table III EEG + ECG + context + HR-excess vs EEG + ECG + context sens>=0.7 detected ref",
+   "where": "Table II (ablation) EEG + ECG + context + HR-excess vs EEG + ECG + context sens>=0.7 detected ref",
    "quoted": 387,
    "recomputed": 387.0,
    "ok": true,
    "source": "ablation.json"
   },
   {
-   "where": "Table III EEG + ECG + context + HR-excess vs EEG + ECG + HR-excess sens>=0.5 ratio",
+   "where": "Table II (ablation) EEG + ECG + context + HR-excess vs EEG + ECG + HR-excess sens>=0.5 ratio",
    "quoted": 0.89,
    "recomputed": 0.89,
    "ok": true,
    "source": "ablation.json"
   },
   {
-   "where": "Table III EEG + ECG + context + HR-excess vs EEG + ECG + HR-excess sens>=0.5 CI lo",
+   "where": "Table II (ablation) EEG + ECG + context + HR-excess vs EEG + ECG + HR-excess sens>=0.5 CI lo",
    "quoted": 0.83,
    "recomputed": 0.83,
    "ok": true,
    "source": "ablation.json"
   },
   {
-   "where": "Table III EEG + ECG + context + HR-excess vs EEG + ECG + HR-excess sens>=0.5 CI hi",
+   "where": "Table II (ablation) EEG + ECG + context + HR-excess vs EEG + ECG + HR-excess sens>=0.5 CI hi",
    "quoted": 0.96,
    "recomputed": 0.96,
    "ok": true,
    "source": "ablation.json"
   },
   {
-   "where": "Table III EEG + ECG + context + HR-excess vs EEG + ECG + HR-excess sens>=0.5 detected",
+   "where": "Table II (ablation) EEG + ECG + context + HR-excess vs EEG + ECG + HR-excess sens>=0.5 detected",
    "quoted": 287,
    "recomputed": 287.0,
    "ok": true,
    "source": "ablation.json"
   },
   {
-   "where": "Table III EEG + ECG + context + HR-excess vs EEG + ECG + HR-excess sens>=0.5 detected ref",
+   "where": "Table II (ablation) EEG + ECG + context + HR-excess vs EEG + ECG + HR-excess sens>=0.5 detected ref",
    "quoted": 278,
    "recomputed": 278.0,
    "ok": true,
    "source": "ablation.json"
   },
   {
-   "where": "Table III EEG + ECG + context + HR-excess vs EEG + ECG + HR-excess sens>=0.6 ratio",
+   "where": "Table II (ablation) EEG + ECG + context + HR-excess vs EEG + ECG + HR-excess sens>=0.6 ratio",
    "quoted": 0.9,
    "recomputed": 0.9,
    "ok": true,
    "source": "ablation.json"
   },
   {
-   "where": "Table III EEG + ECG + context + HR-excess vs EEG + ECG + HR-excess sens>=0.6 CI lo",
+   "where": "Table II (ablation) EEG + ECG + context + HR-excess vs EEG + ECG + HR-excess sens>=0.6 CI lo",
    "quoted": 0.86,
    "recomputed": 0.86,
    "ok": true,
    "source": "ablation.json"
   },
   {
-   "where": "Table III EEG + ECG + context + HR-excess vs EEG + ECG + HR-excess sens>=0.6 CI hi",
+   "where": "Table II (ablation) EEG + ECG + context + HR-excess vs EEG + ECG + HR-excess sens>=0.6 CI hi",
    "quoted": 0.95,
    "recomputed": 0.95,
    "ok": true,
    "source": "ablation.json"
   },
   {
-   "where": "Table III EEG + ECG + context + HR-excess vs EEG + ECG + HR-excess sens>=0.6 detected",
+   "where": "Table II (ablation) EEG + ECG + context + HR-excess vs EEG + ECG + HR-excess sens>=0.6 detected",
    "quoted": 357,
    "recomputed": 357.0,
    "ok": true,
    "source": "ablation.json"
   },
   {
-   "where": "Table III EEG + ECG + context + HR-excess vs EEG + ECG + HR-excess sens>=0.6 detected ref",
+   "where": "Table II (ablation) EEG + ECG + context + HR-excess vs EEG + ECG + HR-excess sens>=0.6 detected ref",
    "quoted": 353,
    "recomputed": 353.0,
    "ok": true,
    "source": "ablation.json"
   },
   {
-   "where": "Table III EEG + ECG + context + HR-excess vs EEG + ECG + HR-excess sens>=0.7 ratio",
+   "where": "Table II (ablation) EEG + ECG + context + HR-excess vs EEG + ECG + HR-excess sens>=0.7 ratio",
    "quoted": 0.83,
    "recomputed": 0.83,
    "ok": true,
    "source": "ablation.json"
   },
   {
-   "where": "Table III EEG + ECG + context + HR-excess vs EEG + ECG + HR-excess sens>=0.7 CI lo",
+   "where": "Table II (ablation) EEG + ECG + context + HR-excess vs EEG + ECG + HR-excess sens>=0.7 CI lo",
    "quoted": 0.78,
    "recomputed": 0.78,
    "ok": true,
    "source": "ablation.json"
   },
   {
-   "where": "Table III EEG + ECG + context + HR-excess vs EEG + ECG + HR-excess sens>=0.7 CI hi",
+   "where": "Table II (ablation) EEG + ECG + context + HR-excess vs EEG + ECG + HR-excess sens>=0.7 CI hi",
    "quoted": 0.87,
    "recomputed": 0.87,
    "ok": true,
    "source": "ablation.json"
   },
   {
-   "where": "Table III EEG + ECG + context + HR-excess vs EEG + ECG + HR-excess sens>=0.7 detected",
+   "where": "Table II (ablation) EEG + ECG + context + HR-excess vs EEG + ECG + HR-excess sens>=0.7 detected",
    "quoted": 425,
    "recomputed": 425.0,
    "ok": true,
    "source": "ablation.json"
   },
   {
-   "where": "Table III EEG + ECG + context + HR-excess vs EEG + ECG + HR-excess sens>=0.7 detected ref",
+   "where": "Table II (ablation) EEG + ECG + context + HR-excess vs EEG + ECG + HR-excess sens>=0.7 detected ref",
    "quoted": 435,
    "recomputed": 435.0,
    "ok": true,
