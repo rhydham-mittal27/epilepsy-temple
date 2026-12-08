@@ -15,7 +15,7 @@
 > - a **multimodal** detector (behind-the-ear EEG + heart + muscle + motion) on **SeizeIT2** (125 patients, 883 seizures, 11,626 h), streamed straight from the cloud, plus a raw-EEG CNN;
 > - an electrode-quality test and an **adult validation on Siena** (14 patients, 47 seizures, full cap + ECG);
 > - a live, single-screen visual lab of the whole thing;
-> - a full **project write-up** (`paper/main.pdf`): a working record of the whole project. It is not peer reviewed and has not been posted on any preprint server.
+> - a full project write-up, temporarily withdrawn from this repository while the related paper is under journal review.
 > - the **analysis code for a focused journal manuscript** on behind-the-ear EEG and ECG fusion with calibrated thresholds, including a script that recomputes every number (`epilepsy_sim/detect/paper_a/`).
 >
 > ⚠️ **Research prototype, not a medical device.** Nothing here is validated for clinical use.
@@ -97,7 +97,6 @@ flowchart LR
 | 13 | How can false alarms be cut further? What kinds of false alarms are there? | `detect/fa_reduction.py`, `detect/analysis_fa_types.py`, `False_Alarm_Reduction.md` |
 | 14 | Does Fourier analysis or noise reduction cut false alarms? | `detect/fourier_denoise.py`, `detect/seizeit2_spectral.py`, `Fourier_and_Denoising.md` |
 | 15 | What would Prototype 1 cost to build, at each level of "from scratch"? | `hardware/` (parts, prices, sizes, drawings; `hardware/Levels/`) |
-| 16 | Everything, written up as a research paper | `paper/main.pdf` (LaTeX source in `paper/`) |
 
 ---
 
@@ -115,7 +114,6 @@ epilepsy_temple/
 ├── Electrodes_and_Siena_Validation.md  electrode-stability test + adult validation on Siena
 ├── False_Alarm_Reduction.md         tonic-clonic mode, ear + back of head, cluster prior, resting mode, false-alarm types, SzCORE precision
 ├── Fourier_and_Denoising.md         Fourier analysis of seizures vs false alarms; cleaning + spectral features (2 patients, then all 125)
-├── paper/                           research paper (LaTeX source + main.pdf)
 ├── hardware/                        Prototype 1 parts: <Component>/<Model>/ with INR_<price>.txt, image, size.txt;
 │   ├── Levels/                      five build levels (kit -> cheap modules -> open-source board -> custom -> hand-soldered)
 │   └── generate_hardware_folders.py rebuilds the whole folder from one parts table
@@ -517,7 +515,6 @@ EEG alone gives far too many false alarms (§6.5). The planned fixes:
 | [`False_Alarm_Reduction.md`](False_Alarm_Reduction.md) | Tonic-clonic and long-seizure alarm modes, dedicated convulsive model, ear + back of head (Siena, CHB-MIT), seizure-cluster prior, resting mode, anonymised clocks, false-alarm taxonomy, type-aware verifier, SzCORE precision, Prototype 1 conclusions |
 | [`Fourier_and_Denoising.md`](Fourier_and_Denoising.md) | Fourier spectra of seizures vs false alarms vs background; 5 cleaning variants + artefact-aware spectral features on 2 patients, then all 125 patients (ear EEG only and best model) |
 | [`hardware/README.md`](hardware/README.md), [`hardware/Levels/README.md`](hardware/Levels/README.md) | Prototype 1 parts list (price, size, drawing per model) and five build levels from ~Rs 6.6k to ~Rs 38k |
-| [`paper/main.pdf`](paper/main.pdf) | The whole project as a working write-up (IMRaD, LaTeX source in `paper/`). Not peer reviewed; not posted on any preprint server |
 | [`epilepsy_sim/detect/paper_a/README.md`](epilepsy_sim/detect/paper_a/README.md) | Reproduction guide for the focused manuscript: calibrated protocol, bootstrap, Wilcoxon, SzCORE, HR-excess ablation, leakage checks |
 | [`Inference_Formulas.md`](Inference_Formulas.md) | Measured vs inferred; Bayes, least squares, Kalman, ABC; derivations for K⁺, Cl⁻, E/I, fNIRS; verification audit |
 | [`epilepsy_sim/SIMULATION.md`](epilepsy_sim/SIMULATION.md) | Full model documentation: equations, parameters with sources, validation, results, 14-step calibration log |

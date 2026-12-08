@@ -25,3 +25,6 @@ epilepsy_sim/detect/results_seizeit2_partial/
 
 # --- job logs ---
 epilepsy_sim/detect/logs/
+
+# Working write-up kept private until Paper A is published
+paper/
